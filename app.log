@@ -1,0 +1,143 @@
+nohup: ignoring input
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:80
+ * Running on http://10.0.116.141:80
+Press CTRL+C to quit
+200.69.39.245 - - [14/Dec/2026 08:00:16] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+200.69.39.245 - - [14/Dec/2026 08:01:09] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+49.37.241.243 - - [14/Dec/2026 08:01:38] "GET / HTTP/1.1" 200 -
+49.37.241.243 - - [14/Dec/2026 08:01:38] "GET /favicon.ico HTTP/1.1" 404 -
+[2026-12-14 08:01:59,835] ERROR in app: Exception on /login [POST]
+Traceback (most recent call last):
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+_mysql_connector.MySQLInterfaceError: Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "/home/ec2-user/project/app.py", line 53, in login
+    conn = get_db_connection()
+  File "/home/ec2-user/project/app.py", line 17, in get_db_connection
+    return mysql.connector.connect(**DB_CONFIG)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/abstracts.py", line 1604, in connect
+    self._open_connection()
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+mysql.connector.errors.DatabaseError: 2005 (HY000): Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+49.37.241.243 - - [14/Dec/2026 08:01:59] "POST /login HTTP/1.1" 500 -
+[2026-12-14 08:02:17,236] ERROR in app: Exception on /register [POST]
+Traceback (most recent call last):
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+_mysql_connector.MySQLInterfaceError: Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "/home/ec2-user/project/app.py", line 31, in register
+    conn = get_db_connection()
+  File "/home/ec2-user/project/app.py", line 17, in get_db_connection
+    return mysql.connector.connect(**DB_CONFIG)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/abstracts.py", line 1604, in connect
+    self._open_connection()
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+mysql.connector.errors.DatabaseError: 2005 (HY000): Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+49.37.241.243 - - [14/Dec/2026 08:02:17] "POST /register HTTP/1.1" 500 -
+200.69.53.81 - - [14/Dec/2026 08:11:38] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+200.69.53.81 - - [14/Dec/2026 08:12:04] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+200.69.53.81 - - [14/Dec/2026 08:12:27] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+200.69.53.81 - - [14/Dec/2026 08:15:23] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+197.158.33.52 - - [14/Dec/2026 08:25:14] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+200.69.63.154 - - [14/Dec/2026 08:31:39] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+200.69.63.154 - - [14/Dec/2026 08:31:46] "GET /boaform/adminformLogout//boaform/admin/login.asp HTTP/1.0" 404 -
+[2026-12-14 09:02:41,751] ERROR in app: Exception on /register [POST]
+Traceback (most recent call last):
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+_mysql_connector.MySQLInterfaceError: Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "/home/ec2-user/project/app.py", line 31, in register
+    conn = get_db_connection()
+  File "/home/ec2-user/project/app.py", line 17, in get_db_connection
+    return mysql.connector.connect(**DB_CONFIG)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/abstracts.py", line 1604, in connect
+    self._open_connection()
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+mysql.connector.errors.DatabaseError: 2005 (HY000): Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+49.37.241.243 - - [14/Dec/2026 09:02:41] "POST /register HTTP/1.1" 500 -
+[2026-12-14 09:02:54,007] ERROR in app: Exception on /register [POST]
+Traceback (most recent call last):
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+_mysql_connector.MySQLInterfaceError: Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.9/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "/home/ec2-user/project/app.py", line 31, in register
+    conn = get_db_connection()
+  File "/home/ec2-user/project/app.py", line 17, in get_db_connection
+    return mysql.connector.connect(**DB_CONFIG)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+    self.connect(**kwargs)
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/abstracts.py", line 1604, in connect
+    self._open_connection()
+  File "/usr/local/lib64/python3.9/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+    raise get_mysql_exception(
+mysql.connector.errors.DatabaseError: 2005 (HY000): Unknown MySQL server host 'database-1.cpqswcak4791.ap-southeast-2.rds.amazonaws.com' (-2)
+49.37.241.243 - - [14/Dec/2026 09:02:54] "POST /register HTTP/1.1" 500 -
